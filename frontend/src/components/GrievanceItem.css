@@ -1,0 +1,161 @@
+.grievance-item {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.grievance-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.grievance-header {
+  padding: 1.25rem;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.grievance-header:hover {
+  background-color: #f0f0f0;
+}
+
+.grievance-title-section {
+  flex: 1;
+}
+
+.grievance-item h4 {
+  margin: 0 0 0.75rem 0;
+  color: #333;
+  font-size: 1.1rem;
+  word-break: break-word;
+}
+
+.grievance-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.expand-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #667eea;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 1rem;
+  flex-shrink: 0;
+}
+
+.expand-btn:hover {
+  color: #5568d3;
+}
+
+.grievance-content {
+  padding: 1.25rem;
+}
+
+.grievance-description {
+  margin: 0 0 1rem 0;
+  color: #555;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.grievance-date {
+  margin: 0 0 1rem 0;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.grievance-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.edit-form {
+  background: #fafafa;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.edit-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.edit-form .form-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.edit-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.edit-form input,
+.edit-form textarea,
+.edit-form select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus,
+.edit-form select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.edit-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.edit-actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 480px) {
+  .grievance-header {
+    flex-direction: column;
+  }
+
+  .expand-btn {
+    margin-left: 0;
+    margin-top: 0.5rem;
+    align-self: flex-end;
+  }
+
+  .grievance-badges {
+    justify-content: flex-start;
+  }
+}

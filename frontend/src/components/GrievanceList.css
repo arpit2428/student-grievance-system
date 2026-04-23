@@ -1,0 +1,22 @@
+.grievance-list {
+  width: 100%;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+  font-style: italic;
+}
+
+.grievances-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+@media (max-width: 768px) {
+  .grievances-grid {
+    grid-template-columns: 1fr;
+  }
+}
